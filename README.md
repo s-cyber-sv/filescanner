@@ -16,10 +16,10 @@ Los escanea de a uno, en orden de llegada, y muestra el resultado de cada uno.
 
 Se hace una sola vez por PC. Los comandos son para WSL/Linux. En WSL, instalá Python y Node.js dentro de WSL: no mezcles con los de Windows.
 
-Clonar el repo (reemplazá `URL_DEL_REPO` por la dirección real):
+Clonar el repo:
 
 ```bash
-git clone URL_DEL_REPO filescanner
+git clone https://github.com/s-cyber-sv/filescanner.git
 cd filescanner
 ```
 
